@@ -40,7 +40,7 @@ npm view @deepseek-ai/dsh dist-tags
 
 ### 2.插件位置和配置文件位置
 
-#### 你的"web profile"里已经装了完整插件树
+#### "web profile"里已经装了完整插件树
 
 ```
 C:\Users\hurri\.dsh\profiles\node_modules\
